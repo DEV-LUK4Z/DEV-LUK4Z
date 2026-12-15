@@ -1,8 +1,6 @@
 ![Header](imagens/github-header-banner.png)
 
-<div data-importer="profile-views">
-  <img data-importer="profile-views" src="https://visitor-badge.laobi.icu/badge?page_id=DEV-LUK4Z.DEV-LUK4Z&left_color=tomato&right_color=darkgreen&left_text=OBSERVADORES%20"  />
-</div>
+![visitors](https://visitor-badge.laobi.icu/badge?page_id=DEV-LUK4Z&left_text=OBSERVADORES&right_color=%23e01600&logo=github)
 
 ##
 ### Bem-vindo ao meu perfil
