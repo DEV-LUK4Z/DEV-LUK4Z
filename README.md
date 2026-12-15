@@ -1,85 +1,50 @@
-# Olá, eu sou o Lucas Santos! 👋
-
-<br>
-
-Desenvolvedor e pesquisador de tecnologias imersivas, recém-formado em **Sistemas de Informação** pela **Universidade Federal do Pará (UFPA)**.
-
-Minha paixão está na intersecção entre o mundo físico e o digital, com foco em criar experiências interativas e significativas através da **Realidade Virtual (VR)**, **Aumentada (AR)** e **Mista (MR)**. Embora minha jornada profissional esteja apenas começando, já apliquei meus conhecimentos em projetos acadêmicos e de extensão que me deram uma base sólida em desenvolvimento de software, gerenciamento de projetos e resolução de problemas.
-
-Busco oportunidades para aplicar meu conhecimento e minhas habilidades em projetos inovadores, contribuindo para o futuro da interação humano-computador.
-
----
-
-### 🌱 O que estou estudando no momento:
-
-* 🔭 Aprofundando meus estudos em desenvolvimento web full-stack com **Python** e **Django**.
-* 🚀 Explorando frameworks como **A-Frame** e **Three.js** para criação de experiências VR na web.
-* 💡 Buscando minha primeira oportunidade no mercado para colaborar, aprender e crescer em um time de desenvolvimento.
-
----
-
-### 💻 Tech Stack & Ferramentas
-
-<p align="left">
-  <strong>Linguagens:</strong><br>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E" alt="javascript"/> </a>
-  <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" alt="python"/> </a>
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" alt="html5"/> </a>
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white" alt="css3"/> </a>
-</p>
-
-<p align="left">
-  <strong>Frameworks e Bibliotecas:</strong><br>
-  <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white" alt="django"/> </a>
-</p>
-
-<p align="left">
-  <strong>Banco de Dados:</strong><br>
-  <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="postgresql"/> </a>
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white" alt="mysql"/> </a>
-</p>
-
-<p align="left">
-  <strong>Ferramentas e Outros:</strong><br>
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white" alt="git"/> </a>
-  <a href="https://www.blender.org/" target="_blank" rel="noreferrer"> <img src="https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white" alt="blender"/> </a>
-  <a href="https://www.canva.com" target="_blank" rel="noreferrer"> <img src="https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white" alt="canva"/> </a>
-</p>
-
----
-
-### 🎓 Experiência Acadêmica e Projetos Relevantes
-
-Embora eu não tenha experiência de mercado formal, desenvolvi habilidades práticas através de projetos e bolsas na universidade:
-
-* **Tutor de Informática | Programa de Tutoria Discente (UFPA)**
-    * Forneci suporte técnico e mentoria a discentes, aprimorando minhas habilidades de comunicação e resolução de problemas.
-    * Auxiliei colegas a superarem desafios com ferramentas de software e conceitos básicos de tecnologia da informação.
-
-* **Bolsista de Extensão | Projeto "Educando e aprendendo com recursos naturais quilombolas"**
-    * Fui responsável pelo gerenciamento de banco de dados, garantindo a integridade e organização das informações do projeto.
-    * Administrei as redes sociais do projeto e prestei suporte técnico geral para a equipe, atuando de forma proativa e colaborativa.
-
----
-
-### 🔗 Onde me encontrar:
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/luk4z)
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/lucas_santos.png) 
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/lucas.nao.sabe) 
----
-
-### 📊 Minhas Estatísticas no GitHub:
-
-![](https://github-readme-stats.vercel.app/api?username=DEV-LUK4Z&theme=dark&hide_border=true&include_all_commits=true&count_private=true)
-![](https://github-readme-streak-stats.herokuapp.com/?user=DEV-LUK4Z&theme=dark&hide_border=true)
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=DEV-LUK4Z&theme=dark&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
-
----
-
-### E um gatinho aleatório para alegrar seu dia :)
-<div align="center">
-  <img src="https://media.tenor.com/yPiTwzS8p8gAAAAC/cat-paws-cute-cats.gif" width="400">
+<div data-importer="border">
+  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=150&color=gradient&section=header&reversal=false&text=LUK4Z%2C+aqui%21&textBg=false&fontColor=0A2144&fontSize=75&fontAlign=30&fontAlignY=40&animation=fadeIn&rotate=0&stroke=ffff&strokeWidth=5&descSize=20&descAlign=91&descAlignY=82&color=F7001D">
+</div>
+<div data-importer="profile-views" align="left">
+  <img data-importer="profile-views" src="https://visitor-badge.laobi.icu/badge?page_id=DEV-LUK4Z.DEV-LUK4Z&left_color=tomato&right_color=darkgreen&left_text=OBSERVADORES%20"  />
 </div>
 
-[![](https://visitcount.itsvg.in/api?id=DEV-LUK4Z&icon=9&color=8)](https://visitcount.itsvg.in)
+<div align="left">
+  <p>
+    Desenvolvedor em constante evolução, estudando e construindo projetos práticos com foco em Back-end <strong>(Python / FastAPI)</strong>, Modelagem de Bancos de Dados Relacionais e Interfaces Web limpas e funcionais. <br/><br/>Atualmente, aplico o que aprendo desenvolvendo sistemas de gestão, APIs modulares e soluções self-hosted,<br/>sempre buscando melhorar na organização do código e na experiência de uso. Nos momentos livres, gosto de<br/>experimentar com automação, servidores caseiros em Linux e eletrônica com Arduino.
+  </p>
+  
+</div>
+
+<div data-importer="socials" align="left">
+  <a href="https://www.linkedin.com/in/luk4z/" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="linkedin logo"  />
+  </a>
+  <a href="https://www.instagram.com/lucas.nao.sabe" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="instagram logo"  />
+  </a>
+  <a href="https://www.youtube.com/@_luk4z_" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=Youtube&logo=youtube&label=&color=FF0000&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="youtube logo"  />
+  </a>
+</div>
+
+
+<br clear="both">
+
+<div data-importer="techs" align="left">
+  <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white&style=for-the-badge" height="40" alt="python logo"  />
+  <img width="12" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white&style=for-the-badge" height="40" alt="fastapi logo"  />
+  <img width="12" />
+  <img src="https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white&style=for-the-badge" height="40" alt="sqlite logo"  />
+  <img width="12" />
+  <img src="https://img.shields.io/badge/Bootstrap-7952B3?logo=bootstrap&logoColor=white&style=for-the-badge" height="40" alt="bootstrap logo"  />
+  <img width="12" />
+  <img src="https://img.shields.io/badge/Blender-F5792A?logo=blender&logoColor=black&style=for-the-badge" height="40" alt="blender logo"  />
+  <img width="12" />
+  <img src="https://img.shields.io/badge/Godot Engine-478CBF?logo=godotengine&logoColor=white&style=for-the-badge" height="40" alt="godot logo"  />
+</div>
+
+
+
+<div data-importer="border">
+  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&reversal=false&fontSize=70&fontColor=0A2144&fontAlign=50&fontAlignY=50&stroke=-&strokeWidth=0&animation=fadeIn&descSize=20&descAlign=50&descAlignY=50&color=F7001D"  />
+</div>
+
+
